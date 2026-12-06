@@ -256,20 +256,20 @@
 
 # Ranking final
 
-Puntaje de 1 a 5 (5 = mejor). Hay modelos que aparecen solo en la tabla de "Top 10" y no en la anterior para mantenerla legible.
+Puntaje de 1 a 5 (5 = mejor) de los 10 modelos mejor evaluados.
 
 | Top | Modelo | Capital | Rapidez | Escalabilidad | Ventaja defendible | Total |
 |---|---|:-:|:-:|:-:|:-:|:-:|
-| 1 | #2 Auditor de Cuentas a Éxito | 5 | 5 | 4 | 3 | **17** |
-| 2 | #7 Transiciones | 5 | 5 | 4 | 4 | **18** |
+| 1 | #7 Transiciones | 5 | 5 | 4 | 4 | **18** |
+| 2 | #2 Auditor de Cuentas a Éxito | 5 | 5 | 4 | 3 | **17** |
 | 3 | #3 Delegado de Datos | 5 | 5 | 4 | 3 | **17** |
 | 4 | #24 Recepcionista IA | 5 | 5 | 5 | 2 | **17** |
 | 5 | #22 Oficina Espejo | 5 | 4 | 4 | 3 | **16** |
 | 6 | #1 Cliente Libre Pyme | 5 | 3 | 4 | 4 | **16** |
 | 7 | #26 Academia IA SENCE | 4 | 3 | 4 | 4 | **15** |
-| 8 | #13 Pickleball Pop-Up | 4 | 5 | 3 | 2 | **14** |
-| 9 | #12 Sauna Social Móvil | 3 | 4 | 3 | 4 | **14** |
-| 10 | #29 Carga en tu Edificio | 3 | 3 | 5 | 4 | **15** |
+| 8 | #29 Carga en tu Edificio | 3 | 3 | 5 | 4 | **15** |
+| 9 | #13 Pickleball Pop-Up | 4 | 5 | 3 | 2 | **14** |
+| 10 | #12 Sauna Social Móvil | 3 | 4 | 3 | 4 | **14** |
 
 ## Recomendación de Norte: tres apuestas complementarias
 
