@@ -30,3 +30,4 @@ Agencia de marketing y creación de contenido operada por agentes de IA, con Wal
 - `briefs/` — encargos abiertos (uno por archivo, `AAAA-MM-DD-cliente-tema.md`).
 - `entregables/` — piezas terminadas y aprobadas por Ancla.
 - `reportes/` — reportes de resultados de Sextante.
+- `herramientas/` — guías de herramientas conectadas (Higgsfield para imagen y video).

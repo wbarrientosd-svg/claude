@@ -57,4 +57,5 @@ Secuencia a ejecutar cada mañana, en este orden:
 - Proyecto en `agencia/` (plan de negocio, operación, clientes, briefs, entregables y reportes).
 - Se activa con `/agencia <encargo>` o `claude --agent aurora`.
 - Equipo de subagentes en `.claude/agents/`: Atlas (estrategia), Pluma (copy), Prisma (diseño), Lumen (video), Eco (redes), Raíz (SEO), Chispa (ads), Sextante (analítica), Puente (ventas) y Ancla (calidad).
+- Imagen y video con Higgsfield: guía en `agencia/herramientas/higgsfield.md` (Prisma y Lumen).
 - Regla: nada se publica, se envía o implica gasto sin aprobación de Waldemar.

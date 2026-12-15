@@ -2,7 +2,7 @@
 
 - **Sitio:** distribuidoracatan.cl (Shopify; es el canal web, no el negocio completo)
 - **Contacto comercial:** ventas@distribuidoracatan.cl
-- **Mercado:** Chile · CLP · zona horaria -04
+- **Mercado:** Chile · CLP · America/Santiago (-03 en verano, -04 en invierno)
 - **Rol del dueño:** Waldemar define la estrategia y aprueba; no gestiona la operación.
 
 ## Por completar (Atlas)
